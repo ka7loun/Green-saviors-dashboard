@@ -1,0 +1,120 @@
+﻿.contact-us-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(25, 28, 25, 0.6);
+  backdrop-filter: blur(2px); /* Adds blur effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.contact-us-card {
+  background-color: rgba(18, 37, 18, 0.915);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px;
+
+  border: 1px solid rgb(59, 61, 50);
+  width: 90%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  text-align: left;
+  position: relative;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.contact-us-title {
+  font-family: "Lato", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #3e6b35;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.contact-us-icon {
+  margin-right: 0.5rem;
+  color: #88a09e;
+}
+
+.contact-us-group {
+  margin-bottom: 1.5rem;
+}
+
+.contact-us-label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #3e6b35;
+}
+
+.contact-us-required {
+  color: red;
+}
+
+.contact-us-input,
+.contact-us-textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #587e5466;
+  border-radius: 5px;
+  font-size: 1rem;
+  color: #ffffff80;
+  font-family: "Lato", sans-serif;
+  transition: border-color 0.3s ease-in-out;
+  background-color: #38562ad5;
+}
+.contact-us-input input {
+  background-color: #38562ad5;
+}
+
+.contact-us-input:focus,
+.contact-us-textarea:focus {
+  outline: none;
+  border-color: #3e6b35;
+}
+
+.contact-us-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact-us-submit {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #88a09e;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-family: "Lato", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.contact-us-submit:hover {
+  background-color: #3e6b35;
+}
+
+.contact-us-message {
+  padding: 0.8rem;
+  border-radius: 5px;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.contact-us-message.success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.contact-us-message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
